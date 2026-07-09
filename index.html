@@ -68,7 +68,7 @@
             margin: 50px 0;
         }
         .purple{
-          color: rgb(170, 107, 288);
+          color: rgb(170, 107, 255);
         }
       img{
         border-radius: 50%;
@@ -207,7 +207,87 @@
     font-size: 30px;
     
    }
+@media (max-width:768px){
 
+    nav{
+        flex-direction: column;
+        height:auto;
+        padding:15px 0;
+    }
+
+    nav ul{
+        flex-direction: column;
+        align-items:center;
+        margin-top:10px;
+    }
+
+    nav ul li{
+        margin:10px 0;
+    }
+
+    .first{
+        flex-direction: column-reverse;
+        align-items:center;
+        text-align:center;
+    }
+
+    .leftsection,
+    .rightsection{
+        width:90%;
+        margin:20px;
+    }
+
+    .leftsection{
+        font-size:2rem;
+    }
+
+    .rightsection img{
+        width:220px;
+    }
+
+    .projects{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .project{
+        width:90%;
+    }
+
+    .frontend_dev,
+    .backend_dev,
+    .aiml_dev{
+        flex-wrap:wrap;
+        gap:15px;
+        justify-content:center;
+    }
+
+    .frontend_dev_skill,
+    .backend_dev_skill,
+    .aiml_dev_skill{
+        width:140px;
+    }
+
+    .box{
+        height:auto;
+        gap:20px;
+    }
+
+    .box_one{
+        height:auto;
+        padding:20px;
+    }
+
+    .secondsection,
+    .thirdsection,
+    .foursection{
+        height:auto;
+    }
+
+    hr{
+        margin:30px 20px;
+    }
+}
 
 
     </style>
@@ -232,7 +312,7 @@
     <main>
         <section class="first">
             <div class="leftsection">
-                Hi,My Name is <span class="purple">Dhaval Sutahr</span>.
+                Hi,My Name is <span class="purple">Dhaval Suthar</span>.
                 <br>
                 Currently I Study at Government Engineering College Modasa.In Computer Engineering Department.
                 <div>I am 
@@ -274,7 +354,7 @@
                 <li>Sk-learn</li>
             </ul></div>
             <div class="project">
-                <h3>Personal PortFolio</h3>
+                <h3>Personal Portfolio</h3>
                 <p>Create Protfoloio web which shows personal and professional information.</p>
                  Technoloy Uses:
                 <ul>
@@ -306,7 +386,7 @@
         <h1>Skill</h1>
          <div class="aboutline"></div>
         <div class="skill">
-            <h2>1.Frontend Developer</h2>
+            <h2>1.Frontend</h2>
             <div class="frontend_dev">
                 <div class="frontend_dev_skill"><h3>HTML</h3>
                 Intermideate</div>
@@ -324,7 +404,7 @@
                 Intermideate
                 </div>
             </div>
-             <h2>2.Backtend Developer</h2>
+             <h2>2.Backtend</h2>
             <div class="backend_dev">
                 <div class="backend_dev_skill"><h3>Node_Js</h3>
                 Intermideate</div>
